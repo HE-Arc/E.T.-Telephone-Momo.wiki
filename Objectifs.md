@@ -7,3 +7,4 @@
   * Chacun doit décrire le dessin
   * Repeat
 * Pouvoir liker un dessin/phrase
+* Lister les parties d'un user
