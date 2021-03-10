@@ -1,3 +1,2 @@
-# Maquettes des interfaces
-Image:  
+# Maquettes des interfaces  
 ![MLD](./img/mockup.png)
